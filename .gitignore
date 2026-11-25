@@ -480,3 +480,19 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+
+# Variables de entorno
+.env.*
+!.env.example
+
+# Configuraciones locales que pueden contener secretos
+appsettings.Development.json
+appsettings.Local.json
+
+# Claves privadas y certificados
+*.pem
+*.key
+
+# Respaldos locales de SQL Server
+*.bak
